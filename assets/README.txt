@@ -1,0 +1,1 @@
+Place the final approved portrait here as profile.jpg. The current demo intentionally uses a non-identifying KB placeholder until the real photo is supplied.
